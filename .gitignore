@@ -1,0 +1,26 @@
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.venv/
+venv/
+env/
+.env
+
+# ===== Données générées par le projet =====
+# Descriptions YouTube téléchargées
+descriptions/
+# Documents Google téléchargés
+downloaded_docs/
+# JSON intermédiaires
+google_links.json
+_liste_videos.json
+_index.txt
+
+# Fichiers .txt de descriptions 
+[0-9]*_*.txt
